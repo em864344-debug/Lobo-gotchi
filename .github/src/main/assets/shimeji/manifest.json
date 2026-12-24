@@ -1,0 +1,9 @@
+{
+  "enabled": true,
+  "callAppSpriteDirectly": true,
+  "sizeDp": 78,
+  "walkSpeed": 4,
+  "enableGravity": true,
+  "enableTouchDrag": true,
+  "sprites": []
+}
