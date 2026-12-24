@@ -1,0 +1,24 @@
+[
+  {
+    "id": "notif-break",
+    "title": "Kitsune te recuerda descansar",
+    "body": "Aviso programado 100% sin Internet fuera de la aplicación.",
+    "triggerType": "on_exit",
+    "delaySeconds": 8,
+    "intervalMinutes": 60,
+    "channelId": "offline_reminders",
+    "vibrate": true,
+    "enabled": true
+  },
+  {
+    "id": "notif-boot",
+    "title": "Tu Shimeji sigue activo",
+    "body": "Los sprites locales cargaron desde assets/www/shimeji/.",
+    "triggerType": "on_boot",
+    "delaySeconds": 12,
+    "intervalMinutes": 0,
+    "channelId": "offline_reminders",
+    "vibrate": false,
+    "enabled": true
+  }
+]
